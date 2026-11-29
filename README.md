@@ -70,8 +70,7 @@ https://github.com/user-attachments/assets/ea00aa21-54c7-4403-a10e-86d1bb049e98
        
 **-Skia4Delphi parts of Yutani — usable solo**       
    Yutani Skia Holographic Splash https://github.com/LaMitaOne/Yutani-Skia-Holographic-Splash     
-   Yutani C.H.A.O.S. Skia (FMX GPU/VCL CPU versions) - Complete Holographic AI Operating System Interface   
-   https://github.com/LaMitaOne/Yutani.CHAOS    
+   Yutani C.H.A.O.S. Skia (FMX GPU/VCL CPU versions) https://github.com/LaMitaOne/Yutani.CHAOS    
             
 🎨 **Skia4Delphi Components:**    
    Alive Progress/Loading circle https://github.com/LaMitaOne/SkiaAliveProgress   
