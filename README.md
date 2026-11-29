@@ -131,7 +131,7 @@ Just one year later, throwing around millions of GPU compute shader particles li
    MiniAudio for Delphi (3D Spatial Audio, MP3/WAV/FLAC & DSP) https://github.com/LaMitaOne/MiniAudio4Delphi       
    TinySoundFont for Delphi (SF2 SoundFont Synthesizer) https://github.com/LaMitaOne/Tinysoundfont4delphi      
    SedaiAudio for Delphi (Multi-Engine Synth & MIDI Workstation) https://github.com/LaMitaOne/SedaiAudio4Delphi     
-   Piper Text-to-Speech (STT Sherpa-ONNX) for Delphi https://github.com/LaMitaOne/PiperTTS4Delphi       
+   Piper Text-to-Speech (TTS Sherpa-ONNX) for Delphi https://github.com/LaMitaOne/PiperTTS4Delphi       
    Vosk Speech-to-Text (STT) for Delphi https://github.com/LaMitaOne/Vosk4Delphi     
         
 🌐 **Network:**    
