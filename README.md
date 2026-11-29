@@ -131,6 +131,7 @@ Just one year later, throwing around millions of GPU compute shader particles li
    MiniAudio for Delphi https://github.com/LaMitaOne/MiniAudio4Delphi       
    TinySoundFont for Delphi https://github.com/LaMitaOne/Tinysoundfont4delphi      
    SedaiAudio for Delphi https://github.com/LaMitaOne/SedaiAudio4Delphi     
+   Piper TTS (Sherpa-ONNX) for Delphi https://github.com/LaMitaOne/PiperTTS4Delphi        
        
 🌐 **Network:**    
    GameNetworkingSockets4delphi https://github.com/LaMitaOne/GameNetworkingSockets4delphi     
