@@ -43,6 +43,7 @@ Most of the projects you see here aren't brand-new ideas—many are modern rebui
      
 Just one year later, throwing around millions of GPU compute shader particles like confetti on iGPUs—and still happy I tried Skia4Delphi :D   
 And yes, after trying new Delphi and Skia4Delphi a year, mhm.... yea i am in, first time that i really not want to open old d7 anymore...
+(A couple things i missed still, but i just make them)    
     
 https://github.com/user-attachments/assets/ea00aa21-54c7-4403-a10e-86d1bb049e98
           
