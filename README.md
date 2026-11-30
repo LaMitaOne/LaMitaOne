@@ -143,13 +143,14 @@ https://github.com/user-attachments/assets/ea00aa21-54c7-4403-a10e-86d1bb049e98
 🗄️ **Database:**       
    GPGPU DataSetFilter https://github.com/LaMitaOne/GPGPU-DataSetFilter           
         
-🖥️ **VCL Components:**    
+🖥️ **VCL/FMX Components:**    
    Flowmotion animated image grid https://github.com/LaMitaOne/Flowmotion        
    Picshow extended https://github.com/LaMitaOne/PicShow-Extended    
    Circlepopup https://github.com/LaMitaOne/Circlepopup     
    MediathekView https://github.com/LaMitaOne/LaMita-MediathekView   
    VCL Custom Threaded Base https://github.com/LaMitaOne/VCLCustomThreadedBase     
    Sidebar Any App https://github.com/LaMitaOne/Sidebar-Any-App      
+   Edge-Docking & Auto-Hide Magnetic Sidebar for Delphi FMX https://github.com/LaMitaOne/FMX-EdgeDockSidebar    
    
    **-Lazarus Components:**   
    Flowmotion animated image grid https://github.com/LaMitaOne/lazarus-flowmotion     
