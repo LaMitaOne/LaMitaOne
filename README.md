@@ -140,8 +140,9 @@ https://github.com/user-attachments/assets/ea00aa21-54c7-4403-a10e-86d1bb049e98
 🌐 **Network:**    
    GameNetworkingSockets4delphi https://github.com/LaMitaOne/GameNetworkingSockets4delphi     
 
-🗄️ **Database:**       
-   GPGPU DataSetFilter https://github.com/LaMitaOne/GPGPU-DataSetFilter           
+🗄️ **Database & Similar:**       
+   GPGPU DataSetFilter https://github.com/LaMitaOne/GPGPU-DataSetFilter         
+   GPGPU LogFileSearch https://github.com/LaMitaOne/GPGPU-LogFileSearch   
         
 🖥️ **VCL/FMX Components:**    
    Flowmotion animated image grid https://github.com/LaMitaOne/Flowmotion        
