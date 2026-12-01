@@ -46,7 +46,7 @@ And yes, after working with modern Delphi and Skia4Delphi for a year, mhm.... ye
 Leaving Delphi 7 behind felt like finally releasing the handbrake.    
 (A couple things i missed still, so I’ll just make them)    
     
-https://github.com/user-attachments/assets/ea00aa21-54c7-4403-a10e-86d1bb049e98
+https://github.com/user-attachments/assets/a81039a5-1485-4653-b142-68930064a66d
           
 <img height="300" alt="Unbenannt" src="https://github.com/user-attachments/assets/259fb660-3919-4576-8c8f-2a39fddffe42" />
        
