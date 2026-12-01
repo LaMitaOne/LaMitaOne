@@ -47,9 +47,7 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
 (A couple things i missed still, so I’ll just make them)    
     
 https://github.com/user-attachments/assets/a81039a5-1485-4653-b142-68930064a66d
-          
-<img height="300" alt="Unbenannt" src="https://github.com/user-attachments/assets/259fb660-3919-4576-8c8f-2a39fddffe42" />
-       
+               
 (Yutani C.H.A.O.S. https://github.com/LaMitaOne/Yutani.CHAOS)    
         
 **Everywhere compiled exe and sample project included, never anything needed to install**           
