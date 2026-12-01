@@ -42,7 +42,8 @@ Some of them are just smaller pieces that happened along the way while learning�
 Most of the projects you see here aren't brand-new ideas—many are modern rebuilds of tools and concepts I originally built (or sketched out in my head) over a decade ago, back when hardware (and Delphi 7) simply couldn't handle them. Today, with Skia4Delphi, Raylib, FMX, and OpenGL Compute Shaders, those old blueprints can finally come to life at 60+ FPS.     
      
 Just one year later, throwing around millions of GPU compute shader particles like confetti on iGPUs—and still happy I tried Skia4Delphi :D   
-And yes, after trying modern Delphi and Skia4Delphi for a year, mhm.... yeah, I'm in, first time that i really don't want to open old d7 anymore...
+And yes, after trying modern Delphi and Skia4Delphi for a year, mhm.... yeah, I'm in, first time that i really don't want to open old d7 anymore...   
+Leaving Delphi 7 behind felt like finally releasing the handbrake.    
 (A couple things i missed still, so I’ll just make them)    
     
 https://github.com/user-attachments/assets/ea00aa21-54c7-4403-a10e-86d1bb049e98
