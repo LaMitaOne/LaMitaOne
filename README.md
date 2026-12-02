@@ -3,9 +3,8 @@
    
 Hi there! 👋 I'm Tamy,     
    
-<img height="200" alt="lamitaone" src="https://github.com/user-attachments/assets/c8435c2e-0670-4761-89d7-0622be74b9f6" />
-   
-          
+<img height="300" alt="LaMiTaOne" src="https://github.com/user-attachments/assets/7dd9b2b1-378a-4a8c-a94e-ea2edf396731" />
+            
 **Delphi tinkerer. Skia4Delphi addict.**     
      
 > *"The final frontier... These are the voyages of the starship DCC-64.  
