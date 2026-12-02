@@ -2,6 +2,9 @@
 # Welcome to the Skia4Delphi(& more) goldmine 🪙
    
 Hi there! 👋 I'm Tamy,     
+   
+<img height="200" alt="lamitaone" src="https://github.com/user-attachments/assets/c8435c2e-0670-4761-89d7-0622be74b9f6" />
+   
           
 **Delphi tinkerer. Skia4Delphi addict.**     
      
