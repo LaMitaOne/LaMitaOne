@@ -3,7 +3,7 @@
    
 Hi there! 👋 I'm Tamy,     
    
-<img height="300" alt="LaMiTaOne" src="https://github.com/user-attachments/assets/7dd9b2b1-378a-4a8c-a94e-ea2edf396731" />
+<img height="280" alt="LaMiTaOne" src="https://github.com/user-attachments/assets/ffa92135-f849-48d7-aff7-6f29d7a52833" />
             
 **Delphi tinkerer. Skia4Delphi addict.**     
      
