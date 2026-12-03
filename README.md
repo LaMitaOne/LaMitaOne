@@ -144,6 +144,7 @@ https://github.com/user-attachments/assets/a81039a5-1485-4653-b142-68930064a66d
 🗄️ **Database & Similar:**       
    GPGPU DataSetFilter https://github.com/LaMitaOne/GPGPU-DataSetFilter         
    GPGPU LogFileSearch https://github.com/LaMitaOne/GPGPU-LogFileSearch   
+   GPGPU StringList https://github.com/LaMitaOne/GPGPU-StringList    
         
 🖥️ **VCL/FMX Components:**    
    Flowmotion animated image grid https://github.com/LaMitaOne/Flowmotion        
