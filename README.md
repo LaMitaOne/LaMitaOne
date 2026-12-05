@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/a81039a5-1485-4653-b142-68930064a66d
                
 (Yutani C.H.A.O.S. https://github.com/LaMitaOne/Yutani.CHAOS)    
         
-**Everywhere compiled exe and sample project included, never anything needed to install**           
+**Everywhere compiled exe(sometimes zipped) and sample project included, never anything needed to install**           
          
 > "The engine is not the framework. The engine is the code you write."    
 > John Carmack      
