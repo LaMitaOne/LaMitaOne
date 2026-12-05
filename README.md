@@ -48,8 +48,8 @@ And yes, after working with modern Delphi and Skia4Delphi for a year, mhm.... ye
 Leaving Delphi 7 behind felt like finally releasing the handbrake.    
 (A couple things i missed still, so I’ll just make them)    
     
-https://github.com/user-attachments/assets/a81039a5-1485-4653-b142-68930064a66d
-               
+<img height="350" alt="Unbenannt" src="https://github.com/user-attachments/assets/ec981457-2b99-4c95-b010-be83cca3d452" />
+    
 (Yutani C.H.A.O.S. https://github.com/LaMitaOne/Yutani.CHAOS)    
         
 **Everywhere compiled exe(sometimes zipped) and sample project included, never anything needed to install**           
