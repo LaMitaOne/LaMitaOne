@@ -50,120 +50,137 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
     
 <img height="350" alt="Unbenannt" src="https://github.com/user-attachments/assets/1736f58d-ddd0-4b47-87db-cc8ba828329b" />
     
-(Yutani C.H.A.O.S. https://github.com/LaMitaOne/Yutani.CHAOS)    
-        
-**Everywhere compiled exe(sometimes zipped) and sample project included, never anything needed to install**           
-         
-> "The engine is not the framework. The engine is the code you write."    
-> John Carmack      
-     
-💠 Yutani - Building better worlds:         
-**-Yutani Engine**       
-   (JoltPhysics/Raylib/R3D/SDL3/MiniAudio/TinySoundFont/SedaiAudio/libmpv/RecastNavigation/Skia4delphi/GameNetworkingSockets)       
-   https://github.com/LaMitaOne/Yutani-Building-better-worlds      
-       
-**-Parts of Yutani — usable with any Raylib (`Yutani.Core` not needed)**    
-   Yutani Voronoi-Destruction-Engine (not Raylib-specific – pure Object Pascal) https://github.com/LaMitaOne/Yutani-Voronoi-Destruction-Engine  
-   Yutani Particle/Materialize/Dematerialize Engine https://github.com/LaMitaOne/Yutani-Particle-Engine             
-   Yutani PathTracing https://github.com/LaMitaOne/Yutani.Render.PathTracing     
-   Yutani Universe Former https://github.com/LaMitaOne/Yutani.UniverseFormer      
-   Yutani GPU particle monster https://github.com/LaMitaOne/Yutani-GPU-Particles   
-   Yutani GPU Info (usable solo) https://github.com/LaMitaOne/Yutani-GPUInfo      
-       
-**-Skia4Delphi parts of Yutani — usable solo**       
-   Yutani Skia Holographic Splash https://github.com/LaMitaOne/Yutani-Skia-Holographic-Splash     
-   Yutani C.H.A.O.S. Skia (FMX GPU/VCL CPU versions) https://github.com/LaMitaOne/Yutani.CHAOS    
-            
-🎨 **Skia4Delphi Components:**    
-   Alive Progress/Loading circle https://github.com/LaMitaOne/SkiaAliveProgress   
-   Audio Visualizer https://github.com/LaMitaOne/SkiaAVisualizer        
-   Skia CustomThreadedBase (this i use mostly) https://github.com/LaMitaOne/SkiaCustomThreadedBase    
-   Skia Alive Grid https://github.com/LaMitaOne/Skia-AliveGrid    
-   Skia-Flowmotion animated image grid https://github.com/LaMitaOne/skia-flowmotion   
-   Skia-Slideshow https://github.com/LaMitaOne/Skia-Slideshow   
-   Skia-Circlepopup https://github.com/LaMitaOne/skia-circlepopup  
-   Skia-CubesPopup https://github.com/LaMitaOne/SkiaCubesPopup   
-   Skia-Button https://github.com/LaMitaOne/SkiaButton    
-   Skia Desktop Pet https://github.com/LaMitaOne/SkiaDesktopPetBase    
-   Skia GalleryFlow https://github.com/LaMitaOne/SkiaGalleryFlow    
-         
-🧪 **Skia4Delphi experimental Components:**    
-   Skia CustomMultithreadedBase  https://github.com/LaMitaOne/SkiaCustomMultiThreadedBase    
-   PageControl & GPU PageControl https://github.com/LaMitaOne/SkiaPageControl   
-   Surface Widget/modules rendering engine https://github.com/LaMitaOne/MRX-Skia-Surface   
-   LCARS fluid engine https://github.com/LaMitaOne/Skia-LCARS-Fluid-Engine   
-   Fluid Magma effect https://github.com/LaMitaOne/Fluid-Magma-Effect    
-   Skia GPU Liquid (up to 1 billion particles & Global Live Telemetry Command Center sample)       
-   https://github.com/LaMitaOne/Skia-GPU-Liquid      
-   Skia GPU Alive Particle Components https://github.com/LaMitaOne/Skia-GPU-Alive-Particle-Components       
-      
-🎮 **Skia4Delphi Games (each one file, no ext engine):**    
-   2D JumpnRun Platformer https://github.com/LaMitaOne/Skia_PlatformerGame   
-   2D MegaCatling (Megaman platformer/shooter) https://github.com/LaMitaOne/Skia-MegaCatling     
-   2D Lemmings/Worms/Portal/Touch hybrid https://github.com/LaMitaOne/SkiaLemmings       
-   2D Side-scrolling space shooter https://github.com/LaMitaOne/SkiaStarPatrols    
-   2D Tetris clone https://github.com/LaMitaOne/Skiatris     
-   2D Skia Powder (Falling Sand Simulation) https://github.com/LaMitaOne/Skia-Powder    
-   2D BombRunner (Bomberman clone) https://github.com/LaMitaOne/SkiaBombRunner     
-   2D Skia Micro Racers https://github.com/LaMitaOne/SkiaMicroRacers     
-   2D Castle Siege Catapult https://github.com/LaMitaOne/SkiaCastleSiege    
-   2D Skia Goo Game https://github.com/LaMitaOne/SkiaGooGame     
-   2.5D C&C style isometric rts https://github.com/LaMitaOne/Skia-RTS-Game   
-   2.5D Isometric cat game https://github.com/LaMitaOne/Skia-A-Cats-Life    
-   2.5D Raycasting doom base https://github.com/LaMitaOne/SkiaDoomBase    
-   2.5D Voxel Raycasting Comanche https://github.com/LaMitaOne/Skia-Voxel-Comanche    
-   3D better go to https://github.com/castle-engine     
-   or...:
-        
-🌋 **SDL3:**    
-   SDL3 CustomThreadedBase https://github.com/LaMitaOne/SDL3CustomThreadedBase   
-   MRX Gamepad Core (sdl3) https://github.com/LaMitaOne/MRX-Gamepad-Core    
-     
-🌋 **Raylib:**   
-   Raylib 3D Delphi wrapper https://github.com/LaMitaOne/r3d-delphi    
-   Raylib CustomThreadedBase https://github.com/LaMitaOne/RaylibCustomThreadedBase   
-   Raylib Erosion Island port https://github.com/LaMitaOne/RaylibErosionStandaloneDelphi  
-   Raylib Sandbox with kraft physics https://github.com/LaMitaOne/RaylibSandbox   
-     
-🌋 **JoltPhysics:**      
-   Jolt Physics for Delphi (+ lil bit enhanced Raylib Sandbox) https://github.com/LaMitaOne/JoltPhysics4Delphi     
-      
-🌋 **Sokol:**   
-   Sokol CustomThreadedBase https://github.com/LaMitaOne/SokolCustomThreadedBase      
-     
-🎧 **Audio:**   
-   MiniAudio for Delphi (3D Spatial Audio, MP3/WAV/FLAC & DSP) https://github.com/LaMitaOne/MiniAudio4Delphi       
-   TinySoundFont for Delphi (SF2 SoundFont Synthesizer) https://github.com/LaMitaOne/Tinysoundfont4delphi      
-   SedaiAudio for Delphi (Multi-Engine Synth & MIDI Workstation) https://github.com/LaMitaOne/SedaiAudio4Delphi     
-   Piper Text-to-Speech (TTS Sherpa-ONNX v1 & v2) for Delphi https://github.com/LaMitaOne/PiperTTS4Delphi       
-   Vosk Speech-to-Text (STT) for Delphi https://github.com/LaMitaOne/Vosk4Delphi     
-        
-🌐 **Network:**    
-   GameNetworkingSockets4delphi https://github.com/LaMitaOne/GameNetworkingSockets4delphi     
+# Yutani C.H.A.O.S.
 
-🗄️ **Database & Similar:**       
-   GPGPU DataSetFilter https://github.com/LaMitaOne/GPGPU-DataSetFilter         
-   GPGPU LogFileSearch https://github.com/LaMitaOne/GPGPU-LogFileSearch   
-   GPGPU StringList https://github.com/LaMitaOne/GPGPU-StringList    
-        
-🖥️ **VCL/FMX Components:**    
-   Flowmotion animated image grid https://github.com/LaMitaOne/Flowmotion        
-   Picshow extended https://github.com/LaMitaOne/PicShow-Extended    
-   Circlepopup https://github.com/LaMitaOne/Circlepopup     
-   MediathekView https://github.com/LaMitaOne/LaMita-MediathekView   
-   VCL Custom Threaded Base https://github.com/LaMitaOne/VCLCustomThreadedBase     
-   Sidebar Any App https://github.com/LaMitaOne/Sidebar-Any-App      
-   Edge-Docking & Auto-Hide Magnetic Sidebar for Delphi FMX https://github.com/LaMitaOne/FMX-EdgeDockSidebar    
-   
-   **-Lazarus Components:**   
-   Flowmotion animated image grid https://github.com/LaMitaOne/lazarus-flowmotion     
-      
-   **-Useful Things To Do (for Delphi):**           
-  Wrapper ideas to try and more https://github.com/LaMitaOne/Useful-Things-To-Do-for-Delphi    
-     
-   **-Useless things, Some tries which didn't fully work out so far:**           
-  WebGPU4Delphi & BGFX_Delphi & more skia4delphi games https://github.com/LaMitaOne/useless-things    
-  DCCrossrenderer-to-paslibVLC https://github.com/LaMitaOne/DCCrossrenderer-to-paslibVLC    
+[GitHub Repository](https://github.com/LaMitaOne/Yutani.CHAOS)
+
+**Everywhere compiled exe (sometimes zipped) and sample project included, never anything needed to install**
+
+> "The engine is not the framework. The engine is the code you write."
+> — John Carmack
+
+## 💠 Yutani – Building better worlds
+
+### Yutani Engine
+(JoltPhysics / Raylib / R3D / SDL3 / MiniAudio / TinySoundFont / SedaiAudio / libmpv / RecastNavigation / Skia4Delphi / GameNetworkingSockets)
+
+[Yutani-Building-better-worlds](https://github.com/LaMitaOne/Yutani-Building-better-worlds)
+
+### Parts of Yutani — usable with any Raylib (`Yutani.Core` not needed)
+- [Yutani-Voronoi-Destruction-Engine](https://github.com/LaMitaOne/Yutani-Voronoi-Destruction-Engine) — not Raylib-specific, pure Object Pascal
+- [Yutani-Particle-Engine](https://github.com/LaMitaOne/Yutani-Particle-Engine)
+- [Yutani.Render.PathTracing](https://github.com/LaMitaOne/Yutani.Render.PathTracing)
+- [Yutani.UniverseFormer](https://github.com/LaMitaOne/Yutani.UniverseFormer)
+- [Yutani-GPU-Particles](https://github.com/LaMitaOne/Yutani-GPU-Particles)
+- [Yutani-GPUInfo](https://github.com/LaMitaOne/Yutani-GPUInfo) — usable solo
+
+### Skia4Delphi parts of Yutani — usable solo
+- [Yutani-Skia-Holographic-Splash](https://github.com/LaMitaOne/Yutani-Skia-Holographic-Splash)
+- [Yutani.CHAOS](https://github.com/LaMitaOne/Yutani.CHAOS) — Skia (FMX GPU / VCL CPU versions)
+
+## 🎨 Skia4Delphi Components
+
+- [SkiaAliveProgress](https://github.com/LaMitaOne/SkiaAliveProgress) — Alive Progress / Loading circle
+- [SkiaAVisualizer](https://github.com/LaMitaOne/SkiaAVisualizer) — Audio Visualizer
+- [SkiaCustomThreadedBase](https://github.com/LaMitaOne/SkiaCustomThreadedBase) — this I use mostly
+- [Skia-AliveGrid](https://github.com/LaMitaOne/Skia-AliveGrid) — Skia Alive Grid
+- [skia-flowmotion](https://github.com/LaMitaOne/skia-flowmotion) — Skia-Flowmotion animated image grid
+- [Skia-Slideshow](https://github.com/LaMitaOne/Skia-Slideshow)
+- [skia-circlepopup](https://github.com/LaMitaOne/skia-circlepopup)
+- [SkiaCubesPopup](https://github.com/LaMitaOne/SkiaCubesPopup)
+- [SkiaButton](https://github.com/LaMitaOne/SkiaButton)
+- [SkiaDesktopPetBase](https://github.com/LaMitaOne/SkiaDesktopPetBase) — Skia Desktop Pet
+- [SkiaGalleryFlow](https://github.com/LaMitaOne/SkiaGalleryFlow)
+
+## 🧪 Skia4Delphi experimental Components
+
+- [SkiaCustomMultiThreadedBase](https://github.com/LaMitaOne/SkiaCustomMultiThreadedBase)
+- [SkiaPageControl](https://github.com/LaMitaOne/SkiaPageControl) — PageControl & GPU PageControl
+- [MRX-Skia-Surface](https://github.com/LaMitaOne/MRX-Skia-Surface) — Surface Widget / modules rendering engine
+- [Skia-LCARS-Fluid-Engine](https://github.com/LaMitaOne/Skia-LCARS-Fluid-Engine) — LCARS fluid engine
+- [Fluid-Magma-Effect](https://github.com/LaMitaOne/Fluid-Magma-Effect)
+- [Skia-GPU-Liquid](https://github.com/LaMitaOne/Skia-GPU-Liquid) — up to 1 billion particles & Global Live Telemetry Command Center sample
+- [Skia-GPU-Alive-Particle-Components](https://github.com/LaMitaOne/Skia-GPU-Alive-Particle-Components)
+
+## 🎮 Skia4Delphi Games (each one file, no ext engine)
+
+- [Skia_PlatformerGame](https://github.com/LaMitaOne/Skia_PlatformerGame) — 2D JumpnRun Platformer
+- [Skia-MegaCatling](https://github.com/LaMitaOne/Skia-MegaCatling) — 2D MegaCatling (Megaman platformer/shooter)
+- [SkiaLemmings](https://github.com/LaMitaOne/SkiaLemmings) — 2D Lemmings/Worms/Portal/Touch hybrid
+- [SkiaStarPatrols](https://github.com/LaMitaOne/SkiaStarPatrols) — 2D Side-scrolling space shooter
+- [Skiatris](https://github.com/LaMitaOne/Skiatris) — 2D Tetris clone
+- [Skia-Powder](https://github.com/LaMitaOne/Skia-Powder) — 2D Skia Powder (Falling Sand Simulation)
+- [SkiaBombRunner](https://github.com/LaMitaOne/SkiaBombRunner) — 2D BombRunner (Bomberman clone)
+- [SkiaMicroRacers](https://github.com/LaMitaOne/SkiaMicroRacers) — 2D Skia Micro Racers
+- [SkiaCastleSiege](https://github.com/LaMitaOne/SkiaCastleSiege) — 2D Castle Siege Catapult
+- [SkiaGooGame](https://github.com/LaMitaOne/SkiaGooGame) — 2D Skia Goo Game
+- [Skia-RTS-Game](https://github.com/LaMitaOne/Skia-RTS-Game) — 2.5D C&C style isometric RTS
+- [Skia-A-Cats-Life](https://github.com/LaMitaOne/Skia-A-Cats-Life) — 2.5D Isometric cat game
+- [SkiaDoomBase](https://github.com/LaMitaOne/SkiaDoomBase) — 2.5D Raycasting doom base
+- [Skia-Voxel-Comanche](https://github.com/LaMitaOne/Skia-Voxel-Comanche) — 2.5D Voxel Raycasting Comanche
+
+For 3D better go to [castle-engine](https://github.com/castle-engine) or...
+
+## 🌋 SDL3
+
+- [SDL3CustomThreadedBase](https://github.com/LaMitaOne/SDL3CustomThreadedBase)
+- [MRX-Gamepad-Core](https://github.com/LaMitaOne/MRX-Gamepad-Core) — sdl3
+
+## 🌋 Raylib
+
+- [r3d-delphi](https://github.com/LaMitaOne/r3d-delphi) — Raylib 3D Delphi wrapper
+- [RaylibCustomThreadedBase](https://github.com/LaMitaOne/RaylibCustomThreadedBase)
+- [RaylibErosionStandaloneDelphi](https://github.com/LaMitaOne/RaylibErosionStandaloneDelphi) — Raylib Erosion Island port
+- [RaylibSandbox](https://github.com/LaMitaOne/RaylibSandbox) — with kraft physics
+
+## 🌋 JoltPhysics
+
+- [JoltPhysics4Delphi](https://github.com/LaMitaOne/JoltPhysics4Delphi) — Jolt Physics for Delphi (+ a little enhanced Raylib Sandbox)
+
+## 🌋 Sokol
+
+- [SokolCustomThreadedBase](https://github.com/LaMitaOne/SokolCustomThreadedBase)
+
+## 🎧 Audio
+
+- [MiniAudio4Delphi](https://github.com/LaMitaOne/MiniAudio4Delphi) — 3D Spatial Audio, MP3/WAV/FLAC & DSP
+- [Tinysoundfont4delphi](https://github.com/LaMitaOne/Tinysoundfont4delphi) — SF2 SoundFont Synthesizer
+- [SedaiAudio4Delphi](https://github.com/LaMitaOne/SedaiAudio4Delphi) — Multi-Engine Synth & MIDI Workstation
+- [PiperTTS4Delphi](https://github.com/LaMitaOne/PiperTTS4Delphi) — Piper Text-to-Speech (TTS Sherpa-ONNX v1 & v2)
+- [Vosk4Delphi](https://github.com/LaMitaOne/Vosk4Delphi) — Vosk Speech-to-Text (STT)
+
+## 🌐 Network
+
+- [GameNetworkingSockets4delphi](https://github.com/LaMitaOne/GameNetworkingSockets4delphi)
+
+## 🗄️ Database & Similar
+
+- [GPGPU-DataSetFilter](https://github.com/LaMitaOne/GPGPU-DataSetFilter)
+- [GPGPU-LogFileSearch](https://github.com/LaMitaOne/GPGPU-LogFileSearch)
+- [GPGPU-StringList](https://github.com/LaMitaOne/GPGPU-StringList)
+
+## 🖥️ VCL/FMX Components
+
+- [Flowmotion](https://github.com/LaMitaOne/Flowmotion) — animated image grid
+- [PicShow-Extended](https://github.com/LaMitaOne/PicShow-Extended) — Picshow extended
+- [Circlepopup](https://github.com/LaMitaOne/Circlepopup)
+- [LaMita-MediathekView](https://github.com/LaMitaOne/LaMita-MediathekView) — MediathekView
+- [VCLCustomThreadedBase](https://github.com/LaMitaOne/VCLCustomThreadedBase) — VCL Custom Threaded Base
+- [Sidebar-Any-App](https://github.com/LaMitaOne/Sidebar-Any-App)
+- [FMX-EdgeDockSidebar](https://github.com/LaMitaOne/FMX-EdgeDockSidebar) — Edge-Docking & Auto-Hide Magnetic Sidebar for Delphi FMX
+
+### Lazarus Components
+
+- [lazarus-flowmotion](https://github.com/LaMitaOne/lazarus-flowmotion) — Flowmotion animated image grid
+
+### Useful Things To Do (for Delphi)
+
+- [Useful-Things-To-Do-for-Delphi](https://github.com/LaMitaOne/Useful-Things-To-Do-for-Delphi) — Wrapper ideas to try and more
+
+### Useless things, some tries which didn't fully work out so far
+
+- [useless-things](https://github.com/LaMitaOne/useless-things) — WebGPU4Delphi & BGFX_Delphi & more skia4delphi games
+- [DCCrossrenderer-to-paslibVLC](https://github.com/LaMitaOne/DCCrossrenderer-to-paslibVLC)
        
 ---
 
