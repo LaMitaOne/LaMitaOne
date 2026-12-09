@@ -157,11 +157,14 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
    
    **-Lazarus Components:**   
    Flowmotion animated image grid https://github.com/LaMitaOne/lazarus-flowmotion     
-
+      
+   **-Useful Things To Do (for Delphi):**           
+  Wrapper ideas to try and more https://github.com/LaMitaOne/Useful-Things-To-Do-for-Delphi    
+     
    **-Useless things, Some tries which didn't fully work out so far:**           
   WebGPU4Delphi & BGFX_Delphi & more skia4delphi games https://github.com/LaMitaOne/useless-things    
   DCCrossrenderer-to-paslibVLC https://github.com/LaMitaOne/DCCrossrenderer-to-paslibVLC    
-      
+       
 ---
 
 📬 Feel free to check out my repositories or reach out!   
