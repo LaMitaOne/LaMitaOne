@@ -151,9 +151,9 @@ For 3D better go to [castle-engine](https://github.com/castle-engine) or...
 - [SedaiAudio4Delphi](https://github.com/LaMitaOne/SedaiAudio4Delphi) — Multi-Engine Synth & MIDI Workstation
 - [PiperTTS4Delphi](https://github.com/LaMitaOne/PiperTTS4Delphi) — Piper Text-to-Speech (TTS Sherpa-ONNX v1 & v2)
 - [Vosk4Delphi](https://github.com/LaMitaOne/Vosk4Delphi) — Vosk Speech-to-Text (STT)
-     
-### 💡 Hardware & Peripherals   
-     
+
+## 💡 Hardware & Peripherals   
+
 - **[OpenRGB4Delphi](https://github.com/LaMitaOne/OpenRGB4Delphi)** – Zero-dependency pure Delphi client library for the OpenRGB SDK (TCP protocol v0–v6), including a real-time FMX showcase with interactive per-LED painting, animated effects, and 60 FPS desktop ambilight.         
     
     
