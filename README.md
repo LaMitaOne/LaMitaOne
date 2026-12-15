@@ -146,8 +146,11 @@ For 3D better go to [castle-engine](https://github.com/castle-engine) or...
 - [SedaiAudio4Delphi](https://github.com/LaMitaOne/SedaiAudio4Delphi) — Multi-Engine Synth & MIDI Workstation
   
 ## 🤖 AI, Speech & Vision
-- [PiperTTS4Delphi](https://github.com/LaMitaOne/PiperTTS4Delphi) — Piper Text-to-Speech (TTS Sherpa-ONNX v1 & v2)
-- [Vosk4Delphi](https://github.com/LaMitaOne/Vosk4Delphi) — Vosk Speech-to-Text (STT)
+- [PiperTTS4Delphi](https://github.com/LaMitaOne/PiperTTS4Delphi) — Piper Text-to-Speech (TTS Sherpa-ONNX v1 & v2)  
+- [Vosk4Delphi](https://github.com/LaMitaOne/Vosk4Delphi) — Vosk Speech-to-Text (STT)  
+- [Whisper4Delphi](https://github.com/LaMitaOne/Whisper4Delphi) — Whisper Speech-to-Text (STT)
+- [Llama4Delphi](https://github.com/LaMitaOne/Llama4Delphi) — Llama offline ai   
+- [ONNX4Delphi](https://github.com/LaMitaOne/ONNX4Delphi) — Delphi wrapper for ONNX Runtime   
   
 ## 💡 Hardware & Peripherals   
 
