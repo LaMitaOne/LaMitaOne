@@ -37,11 +37,8 @@ At the end of the day, it's just a background thread moving pixels around. Same 
 I used to move panels, forms, and pics around... and now I move avatars and whatever I want around. 😎     
 (but with skia4delphi or raylib it looks much cooler)    
      
-Lots of prototypes, but a bit more than only basics mostly... some just trys if I can get it done. But all at a level where its starting to make fun. So still surely usable for some to learn and ...you should finish it :D            
-      
-Some of them are just smaller pieces that happened along the way while learning—and a few already got deprecated again later when I found a better or crazier way to do things. Still far from useless though, because you might still be able to do something cool with them!      
-                      
-Most of the projects you see here aren't brand-new ideas—many are modern rebuilds of tools and concepts I originally built (or sketched out in my head) over a decade ago, back when hardware (and Delphi 7) simply couldn't handle them. Today, with Skia4Delphi, Raylib, FMX, and OpenGL Compute Shaders, those old blueprints can finally come to life at 60+ FPS.     
+Some of them are just smaller pieces that happened along the way while learning—and a few already got deprecated again later when I found a better or crazier way to do things. Still far from useless though, because you might still be able to do something cool with them!        
+Most aren't brand-new ideas—many are modern rebuilds of tools and concepts I originally built (or sketched out in my head) over a decade ago, back when hardware (and Delphi 7) simply couldn't handle them. Today, with Skia4Delphi, Raylib, FMX, and OpenGL Compute Shaders, those old blueprints can finally come to life at 60+ FPS.     
      
 Just one year later, throwing around millions of GPU compute shader particles like confetti on iGPUs—and still happy I tried Skia4Delphi :D   
 And yes, after working with modern Delphi and Skia4Delphi for a year, mhm.... yeah, I'm in, first time that i really don't want to open old d7 anymore...   
@@ -50,15 +47,13 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
     
 <img height="350" alt="Unbenannt" src="https://github.com/user-attachments/assets/1736f58d-ddd0-4b47-87db-cc8ba828329b" />
     
-# Yutani C.H.A.O.S.
-
-[GitHub Repository](https://github.com/LaMitaOne/Yutani.CHAOS)
-
+[Yutani C.H.A.O.S.](https://github.com/LaMitaOne/Yutani.CHAOS)
+    
 **Everywhere compiled exe (sometimes zipped) and sample project included, never anything needed to install**
-
+    
 > "The engine is not the framework. The engine is the code you write."
 > — John Carmack
-
+   
 ## 💠 Yutani – Building better worlds
 
 ### Yutani Engine
