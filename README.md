@@ -150,7 +150,7 @@ For 3D better go to [castle-engine](https://github.com/castle-engine) or...
 - [Tinysoundfont4delphi](https://github.com/LaMitaOne/Tinysoundfont4delphi) — SF2 SoundFont Synthesizer
 - [SedaiAudio4Delphi](https://github.com/LaMitaOne/SedaiAudio4Delphi) — Multi-Engine Synth & MIDI Workstation
   
-## 🤖 Local AI & Speech
+## 🤖 AI, Speech & Vision
 - [PiperTTS4Delphi](https://github.com/LaMitaOne/PiperTTS4Delphi) — Piper Text-to-Speech (TTS Sherpa-ONNX v1 & v2)
 - [Vosk4Delphi](https://github.com/LaMitaOne/Vosk4Delphi) — Vosk Speech-to-Text (STT)
   
