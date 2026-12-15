@@ -3,7 +3,7 @@
    
 Hi there! 👋 I'm Tamy,     
    
-<img height="280" alt="LaMiTaOne" src="https://github.com/user-attachments/assets/ffa92135-f849-48d7-aff7-6f29d7a52833" />
+<img height="180" alt="LaMiTaOne" src="https://github.com/user-attachments/assets/ffa92135-f849-48d7-aff7-6f29d7a52833" />
             
 **Delphi tinkerer. Skia4Delphi addict.**     
      
@@ -26,7 +26,7 @@ Most of my repos started as a 2-hour "can I do this?" challenge that went *sligh
 
 That was the result... Skia-Flowmotion https://github.com/LaMitaOne/skia-flowmotion    
 
-<img width="360" height="202" alt="skia-flowmotion" src="https://github.com/user-attachments/assets/7a968895-083e-4098-9e55-1f5c01737d46" />
+<img width="260" height="202" alt="skia-flowmotion" src="https://github.com/user-attachments/assets/7a968895-083e-4098-9e55-1f5c01737d46" />
      
 > Give it a try too!
 > Maybe I can inspire some people with these ideas. Either way, I’m definitely having a lot of fun building things.
