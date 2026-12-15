@@ -71,7 +71,7 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
 
 ### Skia4Delphi parts of Yutani — usable solo
 - [Yutani-Skia-Holographic-Splash](https://github.com/LaMitaOne/Yutani-Skia-Holographic-Splash)
-- [Yutani.CHAOS](https://github.com/LaMitaOne/Yutani.CHAOS) — Skia (FMX GPU / VCL CPU versions)
+- [Yutani.CHAOS](https://github.com/LaMitaOne/Yutani.CHAOS) — An ultra-lightweight, GPU-accelerated holographic AI desktop overlay   
 
 ## 🎨 Skia4Delphi Components
 
