@@ -65,7 +65,7 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
 - [Yutani-Voronoi-Destruction-Engine](https://github.com/LaMitaOne/Yutani-Voronoi-Destruction-Engine) — not Raylib-specific, pure Object Pascal
 - [Yutani-Particle-Engine](https://github.com/LaMitaOne/Yutani-Particle-Engine) - High-performance 3D particle system with emitters, forces, and shader effects  
 - [Yutani.Render.PathTracing](https://github.com/LaMitaOne/Yutani.Render.PathTracing) - Real-time GPU path-tracing renderer prototype in pure Object Pascal  
-- [Yutani.UniverseFormer](https://github.com/LaMitaOne/Yutani.UniverseFormer) -Star-system generator  
+- [Yutani.UniverseFormer](https://github.com/LaMitaOne/Yutani.UniverseFormer) - Star-system generator  
 - [Yutani-GPU-Particles](https://github.com/LaMitaOne/Yutani-GPU-Particles) - Million-particle 3D GPU compute shader simulation  
 - [Yutani-GPUInfo](https://github.com/LaMitaOne/Yutani-GPUInfo) — Get GPU infos, usable solo
 
