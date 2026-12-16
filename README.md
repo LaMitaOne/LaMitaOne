@@ -125,10 +125,10 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
 - [SkiaPageControl](https://github.com/LaMitaOne/SkiaPageControl) — PageControl & GPU PageControl
 - [MRX-Skia-Surface](https://github.com/LaMitaOne/MRX-Skia-Surface) — Surface Widget / modules rendering engine
 - [Skia-LCARS-Fluid-Engine](https://github.com/LaMitaOne/Skia-LCARS-Fluid-Engine) — LCARS fluid engine
-- [Fluid-Magma-Effect](https://github.com/LaMitaOne/Fluid-Magma-Effect)
+- [Fluid-Magma-Effect](https://github.com/LaMitaOne/Fluid-Magma-Effect) - Particle-based fluid simulation     
 - [Skia-GPU-Liquid](https://github.com/LaMitaOne/Skia-GPU-Liquid) — up to 1 billion particles & Global Live Telemetry Command Center sample  
-- [Skia-GPU-Alive-Particle-Components](https://github.com/LaMitaOne/Skia-GPU-Alive-Particle-Components)   
-- [Skia-Alive-GPU-FormParticleizer](https://github.com/LaMitaOne/Skia-Alive-GPU-FormParticleizer)    
+- [Skia-GPU-Alive-Particle-Components](https://github.com/LaMitaOne/Skia-GPU-Alive-Particle-Components) - GPU-accelerated, physics-driven particle UI components    
+- [Skia-Alive-GPU-FormParticleizer](https://github.com/LaMitaOne/Skia-Alive-GPU-FormParticleizer) - Particleize FireMonkey Form&Controls     
   
 
 ## 🎮 Skia4Delphi Games (each one file, no ext engine)
