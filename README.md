@@ -55,7 +55,7 @@ Leaving Delphi 7 behind felt like finally releasing the handbrake.
 > — John Carmack
    
 
-While trying out my repos you can listen some good music too, love that channel (exzellent while coding too):  
+While trying out my repos you can listen some good music, love that channel (exzellent while coding):  
 60 North Radio - https://60north.radio/   
    
    
