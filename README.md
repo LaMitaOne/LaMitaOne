@@ -164,7 +164,7 @@ For 3D better go to [castle-engine](https://github.com/castle-engine) or...
 
 ## 🌋 Sokol
 
-- [SokolCustomThreadedBase](https://github.com/LaMitaOne/SokolCustomThreadedBase)
+- [SokolCustomThreadedBase](https://github.com/LaMitaOne/SokolCustomThreadedBase) - Threaded base component for Sokol  
 
 
 ## 🖥️ VCL/FMX Components
