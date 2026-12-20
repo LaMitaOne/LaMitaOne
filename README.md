@@ -152,6 +152,7 @@ While trying out my repos you can listen some good music, love that channel (exz
 - [Skia-A-Cats-Life](https://github.com/LaMitaOne/Skia-A-Cats-Life) — 2.5D Isometric cat game
 - [SkiaDoomBase](https://github.com/LaMitaOne/SkiaDoomBase) — 2.5D Raycasting doom base
 - [Skia-Voxel-Comanche](https://github.com/LaMitaOne/Skia-Voxel-Comanche) — 2.5D Voxel Raycasting Comanche
+- [Skia-GPU-Powder-3D](https://github.com/LaMitaOne/Skia-GPU-Powder-3D) — 3D Falling Sand & Voxel Physics Sandbox    
 
 For 3D better go to [castle-engine](https://github.com/castle-engine) or...
 
