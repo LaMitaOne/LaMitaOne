@@ -116,6 +116,7 @@ https://github.com/LaMitaOne/Raylib-ComputeShaderBase
 
 ## 🎨 Skia4Delphi Components
 
+- [Skia-ComputeShaderBase](https://github.com/LaMitaOne/Skia-ComputeShaderBase) — Zero-dependency GPU Compute Shader, SSBO & `ISkCanvas` bridge for Skia4Delphi  
 - [SkiaAliveProgress](https://github.com/LaMitaOne/SkiaAliveProgress) — Alive Progress / Loading circle
 - [SkiaAVisualizer](https://github.com/LaMitaOne/SkiaAVisualizer) — Audio Visualizer
 - [SkiaCustomThreadedBase](https://github.com/LaMitaOne/SkiaCustomThreadedBase) — Threaded base component for Skia4Delphi   
