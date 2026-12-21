@@ -171,7 +171,8 @@ For 3D better go to [castle-engine](https://github.com/castle-engine) or...
 - [RaylibCustomThreadedBase](https://github.com/LaMitaOne/RaylibCustomThreadedBase) - Threaded base component for Raylib  
 - [RaylibErosionStandaloneDelphi](https://github.com/LaMitaOne/RaylibErosionStandaloneDelphi) — Raylib Erosion Island port
 - [RaylibSandbox](https://github.com/LaMitaOne/RaylibSandbox) — Sandbox with kraft physics  
-
+- [Raylib-ComputeShaderBase](https://github.com/LaMitaOne/Raylib-ComputeShaderBase) — Zero-dependency GPU Compute Shader, SSBO & `image2D` bridge for Raylib   
+  
 ## 🌋 Sokol
 
 - [SokolCustomThreadedBase](https://github.com/LaMitaOne/SokolCustomThreadedBase) - Threaded base component for Sokol  
