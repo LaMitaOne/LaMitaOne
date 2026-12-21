@@ -181,13 +181,13 @@ For 3D better go to [castle-engine](https://github.com/castle-engine) or...
 
 ## 🖥️ VCL/FMX Components
 
-- [Flowmotion](https://github.com/LaMitaOne/Flowmotion) — animated image grid
-- [PicShow-Extended](https://github.com/LaMitaOne/PicShow-Extended) — Picshow extended
-- [Circlepopup](https://github.com/LaMitaOne/Circlepopup) - Radial circular popup menu component for VCL
-- [LaMita-MediathekView](https://github.com/LaMitaOne/LaMita-MediathekView) — MediathekView
-- [VCLCustomThreadedBase](https://github.com/LaMitaOne/VCLCustomThreadedBase) — VCL Custom Threaded Base
-- [Sidebar-Any-App](https://github.com/LaMitaOne/Sidebar-Any-App) - Dock any running Windows application  
-- [FMX-EdgeDockSidebar](https://github.com/LaMitaOne/FMX-EdgeDockSidebar) — Edge-Docking & Auto-Hide Magnetic Sidebar for Delphi FMX
+- [Flowmotion](https://github.com/LaMitaOne/Flowmotion) — VCL animated image grid  
+- [PicShow-Extended](https://github.com/LaMitaOne/PicShow-Extended) — VCL Picshow extended  
+- [Circlepopup](https://github.com/LaMitaOne/Circlepopup) - VCL Radial circular popup menu component  
+- [LaMita-MediathekView](https://github.com/LaMitaOne/LaMita-MediathekView) — MediathekView  
+- [VCLCustomThreadedBase](https://github.com/LaMitaOne/VCLCustomThreadedBase) — VCL Custom Threaded Base  
+- [Sidebar-Any-App](https://github.com/LaMitaOne/Sidebar-Any-App) - Dock any running Windows application   
+- [FMX-EdgeDockSidebar](https://github.com/LaMitaOne/FMX-EdgeDockSidebar) — FMX Edge-Docking & Auto-Hide Magnetic Sidebar  
 
 ### Lazarus Components
 
