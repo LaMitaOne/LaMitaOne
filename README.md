@@ -73,6 +73,10 @@ While trying out my repos you can listen some good music, love that channel (exz
 - [Yutani.UniverseFormer](https://github.com/LaMitaOne/Yutani.UniverseFormer) - Star-system generator  
 - [Yutani-GPU-Particles](https://github.com/LaMitaOne/Yutani-GPU-Particles) - Million-particle 3D GPU compute shader simulation  
 - [Yutani-GPUInfo](https://github.com/LaMitaOne/Yutani-GPUInfo) — Get GPU infos, usable solo
+- [Raylib-ComputeShaderBase](https://github.com/LaMitaOne/Raylib-ComputeShaderBase) — Zero-dependency GPU Compute Shader, SSBO & `image2D` bridge for Raylib   
+
+
+https://github.com/LaMitaOne/Raylib-ComputeShaderBase
 
 ### Skia4Delphi parts of Yutani — usable solo
 - [Yutani-Skia-Holographic-Splash](https://github.com/LaMitaOne/Yutani-Skia-Holographic-Splash) - Animated holographic startup splash screen    
