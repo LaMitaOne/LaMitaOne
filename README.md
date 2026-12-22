@@ -126,8 +126,6 @@ While trying out my repos you can listen some good music, love that channel (exz
 - [SkiaDesktopPetBase](https://github.com/LaMitaOne/SkiaDesktopPetBase) — Skia Desktop Pet
 - [SkiaGalleryFlow](https://github.com/LaMitaOne/SkiaGalleryFlow) - A Card Stack / Coverflow control
 - [Skia-VirtualTree](https://github.com/LaMitaOne/Skia-VirtualTree) - A modern, animated virtualized TreeGrid   
-- 
-
 
 ## 🧪 Skia4Delphi experimental Components
 
