@@ -170,7 +170,7 @@ While trying out my repos you can listen some good music, love that channel (exz
 
 
    
-For 3D better go to [castle-engine](https://github.com/castle-engine) or...  
+For more 3D better go to [castle-engine](https://github.com/castle-engine) or...  
   
 ## 🌋 SDL3
 
