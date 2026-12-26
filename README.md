@@ -139,7 +139,7 @@ While trying out my repos you can listen some good music, love that channel (exz
 - [Skia-Alive-GPU-FormParticleizer](https://github.com/LaMitaOne/Skia-Alive-GPU-FormParticleizer) - Particleize FireMonkey Form&Controls     
   
 
-## 🎮 Skia4Delphi Games (each one file, no ext engine)
+## 🎮 Skia4Delphi Games (most one file, no ext engine)
 
 - [Skia_PlatformerGame](https://github.com/LaMitaOne/Skia_PlatformerGame) — 2D JumpnRun Platformer
 - [Skia-MegaCatling](https://github.com/LaMitaOne/Skia-MegaCatling) — 2D MegaCatling (Megaman platformer/shooter)
