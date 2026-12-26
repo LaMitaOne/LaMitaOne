@@ -157,7 +157,7 @@ While trying out my repos you can listen some good music, love that channel (exz
 - [Skia-Voxel-Comanche](https://github.com/LaMitaOne/Skia-Voxel-Comanche) — 2.5D Voxel Raycasting Comanche
 - [Skia-GPU-Powder-3D](https://github.com/LaMitaOne/Skia-GPU-Powder-3D) — 3D Falling Sand & Voxel Physics Sandbox    
 - [Skia-GPU-Catlings](https://github.com/LaMitaOne/Skia-GPU-Catlings) — 2D Lemmings(Catlings)/Worms/Portal/Touch hybrid GPU Version
-- [Skia-GPU-CatlingCommando](https://github.com/LaMitaOne/Skia-GPU-CatlingCommando) — 3D falling-sand RTS & sandbox with Catlings, Tanks, Helicopters and direct unit control
+- [Skia-GPU-CatlingCommand](https://github.com/LaMitaOne/Skia-GPU-CatlingCommand) — 3D falling-sand RTS & sandbox with Catlings, Tanks, Helicopters and direct unit control
 
 
    
