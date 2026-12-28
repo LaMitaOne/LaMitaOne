@@ -66,6 +66,9 @@ While trying out my repos you can listen some good music, love that channel (exz
 
 [Yutani-Building-better-worlds](https://github.com/LaMitaOne/Yutani-Building-better-worlds) - Modular 3D/2D game & simulation engine for Delphi combining Raylib, JoltPhysics, R3D, SDL3, Skia4Delphi, and multi-engine audio (JoltPhysics / Raylib / R3D / SDL3 / MiniAudio / TinySoundFont / SedaiAudio / libmpv / RecastNavigation / Skia4Delphi / GameNetworkingSockets & more) 
 
+<img height="250" alt="yutani-wallpaper uw3" src="https://github.com/user-attachments/assets/15b25894-5bcd-4ae0-a78e-dc19aff5e554" />
+    
+
 ### Parts of Yutani — usable with any Raylib (`Yutani.Core` not needed)
 - [Yutani-Voronoi-Destruction-Engine](https://github.com/LaMitaOne/Yutani-Voronoi-Destruction-Engine) — not Raylib-specific, pure Object Pascal
 - [Yutani-Particle-Engine](https://github.com/LaMitaOne/Yutani-Particle-Engine) - High-performance 3D particle system with emitters, forces, and shader effects  
