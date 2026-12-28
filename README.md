@@ -77,8 +77,9 @@ While trying out my repos you can listen some good music, love that channel (exz
 - [Yutani-GPU-Particles](https://github.com/LaMitaOne/Yutani-GPU-Particles) - Million-particle 3D GPU compute shader simulation  
 - [Yutani-GPUInfo](https://github.com/LaMitaOne/Yutani-GPUInfo) — Get GPU infos, usable solo
 - [Raylib-ComputeShaderBase](https://github.com/LaMitaOne/Raylib-ComputeShaderBase) — Zero-dependency GPU Compute Shader, SSBO & `image2D` bridge for Raylib   
-
-### Skia4Delphi parts of Yutani — usable solo
+- [OpenRA-Map-Loader](https://github.com/LaMitaOne/OpenRA-Map-Loader) — Standalone Delphi parser for .oramap archives, map.yaml & map.bin with VCL sample viewer   
+   
+### Skia4Delphi parts of Yutani — usable solo   
 - [Yutani-Skia-Holographic-Splash](https://github.com/LaMitaOne/Yutani-Skia-Holographic-Splash) - Animated holographic startup splash screen    
 - [Yutani.CHAOS](https://github.com/LaMitaOne/Yutani.CHAOS) — An ultra-lightweight, GPU-accelerated holographic AI desktop overlay   
 
