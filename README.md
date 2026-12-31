@@ -168,7 +168,7 @@ While trying out my repos you can listen some good music, love that channel (exz
 
 - [Skia-GPU-Catlings](https://github.com/LaMitaOne/Skia-GPU-Catlings) — 2D Lemmings(Catlings)/Worms/Portal/Touch hybrid GPU Version
 
-<img height="150" alt="download" src="https://github.com/user-attachments/assets/b7370e72-9136-4e64-80a5-a8062f64877d" />
+<img height="150" alt="Wallpaper" src="https://github.com/user-attachments/assets/2ab00b3c-430d-423b-ab35-1633903c926e" />
 
 - [Skia-GPU-CatlingCommand](https://github.com/LaMitaOne/Skia-GPU-CatlingCommand) — 3D falling-sand RTS & sandbox with Catlings, Tanks, Helicopters and direct unit control
 
