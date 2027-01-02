@@ -172,6 +172,10 @@ While trying out my repos you can listen some good music, love that channel (exz
 
 - [Skia-GPU-CatlingCommand](https://github.com/LaMitaOne/Skia-GPU-CatlingCommand) — 3D falling-sand RTS & sandbox with Catlings, Tanks, Helicopters and direct unit control
 
+<img height="150" alt="768638776-70a118a9-f991-48d1-94ee-2a0f565da198" src="https://github.com/user-attachments/assets/9be925fc-eab7-4b5b-9689-249af5cc74f4" />
+
+- [Alien-Warrior-Factory](https://github.com/LaMitaOne/Alien-Warrior-Factory) — Fighting game with live 3D point-cloud fighters, freehand cuts, shot tunnels, burns, and blood
+
 
    
 For more 3D better go to [castle-engine](https://github.com/castle-engine) or...  
